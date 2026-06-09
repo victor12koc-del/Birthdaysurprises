@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Surprise | Happiest Birthday MercyCutieee</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Outfit:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <meta name="description"
+        content="A special birthday surprise for MercyCutieee Sister. Interactive experience with balloons, cake, and a heartfelt letter.">
+</head>
+
+<body>
+    <div id="app">
+        <!-- Section 1: Welcome -->
+        <section id="welcome-screen" class="screen active">
+            <div class="light-string">
+                <div class="bulb"></div>
+                <div class="bulb"></div>
+                <div class="bulb"></div>
+                <div class="bulb"></div>
+                <div class="bulb"></div>
+                <div class="bulb"></div>
+                <div class="bulb"></div>
+                <div class="bulb"></div>
+            </div>
+            <div class="decorations">
+                <div class="popper popper-left">🎉</div>
+                <div class="popper popper-right">🎉</div>
+                <div class="confetti"></div>
+                <div class="confetti"></div>
+                <div class="confetti"></div>
+                <div class="confetti"></div>
+                <div class="confetti"></div>
+                <div class="streamer"></div>
+                <div class="streamer"></div>
+            </div>
+            <div class="content">
+                <h1 class="fade-in">Welcome to the fantastic day</h1>
+                <button id="enter-btn" class="primary-btn pulse">Enter</button>
+            </div>
+        </section>
+
+        <!-- Section 2: Balloons Swipe -->
+        <section id="balloons-screen" class="screen">
+            <div class="balloon-container" id="balloon-area">
+                <div class="hidden-text">
+                    <h2 id="birthday-text">Happiest birthday MercyCutieee Sister.......</h2>
+                </div>
+                <!-- Balloons will be generated here -->
+                <div id="balloon-cloud"></div>
+            </div>
+            <div class="instruction-container">
+                <p class="swipe-hint">Swipe the balloons to see the magic</p>
+                <button id="more-surprises-btn" class="primary-btn hidden">More surprises await for you.....</button>
+            </div>
+        </section>
+
+        <!-- Section 3: Cake -->
+        <section id="cake-screen" class="screen">
+            <div class="cake-container">
+                <div class="cake">
+                    <div class="plate"></div>
+                    <div class="layer layer-bottom"></div>
+                    <div class="layer layer-middle"></div>
+                    <div class="layer layer-top"></div>
+                    <div class="icing"></div>
+                    <div class="drip drip1"></div>
+                    <div class="drip drip2"></div>
+                    <div class="drip drip3"></div>
+                    <div class="candle-container">
+                        <div class="candle">
+                            <div class="flame" id="flame"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="instruction-container">
+                <p id="cake-instruction">Click to blow the candles</p>
+                <button id="letter-btn" class="primary-btn hidden">A letter for you</button>
+            </div>
+        </section>
+
+        <!-- Section 4: Letter -->
+        <section id="letter-screen" class="screen">
+            <div class="envelope-wrapper">
+                <div id="envelope" class="envelope">
+                    <div class="front"></div>
+                    <div class="top"></div>
+                    <div class="letter">
+                        <p class="letter-text">
+                            Dear Sister,
+
+                            Happiest birthday to you.......
+
+                            Satyam paranjal Sister oru sambavam aanu....
+
+                            Adyam vicharichu katta scene aanenu pinne manasilayi sister serikum cute aanenu.....
+
+                            Birthday kutti, Appol happy aayit adich pwoliki......
+
+                            Puthiya pillere nannayi viratikolo😂😂........
+
+
+                            <span class="sign-off">From yours lovingly unknown ( Pattumenkil kandu pidicho )</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <audio id="birthday-song"
+            src="https://www.chosic.com/wp-content/uploads/2021/04/Happy-Birthday-To-You-Instrumental.mp3" loop></audio>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
